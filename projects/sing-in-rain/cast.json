@@ -1,0 +1,22 @@
+{
+  "nico":   { "skin": "#d9a27a", "hair": { "style": "sidePart", "color": "#3a2415" },
+              "outfit": { "torso": { "kind": "plain", "color": "#f2c230" },
+                          "sleeves": { "color": "#f2c230", "cuff": "#2b3a67" },
+                          "legs": { "color": "#2b3a67", "shoes": "#141826" } } },
+  "sister": { "skin": "#c98a5a", "hair": { "style": "long", "color": "#241610" },
+              "outfit": { "torso": { "kind": "plain", "color": "#e86a5a" },
+                          "sleeves": { "color": "#e86a5a", "length": 0.4 },
+                          "legs": { "color": "#3a5a7a", "shoes": "#f2f0ee" } } },
+  "grandpa":{ "skin": "#b98562", "hair": { "style": "tufts", "color": "#d8d2c8" },
+              "outfit": { "torso": { "kind": "coat", "color": "#6b5a3e", "trim": "#e8c87a" },
+                          "sleeves": { "color": "#6b5a3e" },
+                          "legs": { "color": "#4a3a2a", "shoes": "#2b2726" } } },
+  "baker":  { "skin": "#f0d0b0", "hair": { "style": "beanie", "color": "#d94f30" },
+              "outfit": { "torso": { "kind": "plain", "color": "#f4f2ee" },
+                          "sleeves": { "color": "#f4f2ee", "length": 0.4 },
+                          "legs": { "color": "#6a5a4a", "shoes": "#2b2726" } } },
+  "guard":  { "skin": "#a06a42", "hair": { "style": "spikyTop", "color": "#1c1a1a" },
+              "outfit": { "torso": { "kind": "plaid", "color": "#31556e", "color2": "#1d3342" },
+                          "sleeves": { "color": "#31556e" },
+                          "legs": { "color": "#2b2726", "shoes": "#141826" } } }
+}
