@@ -598,6 +598,10 @@ S("61_we_jumped", 311, "waterLate",
 S("62_middle_folded", 315, "waterLate",
   actors=[A("bram", 1.4, -25.5, yaw=195, face="blank", talk=True, look=[-0.03, 0.02]),
           A("sister", -0.8, -25.5, yaw=175, face="blank", look=[0.02, 0.02])],
+  # motionBlur off: shake pitch flip triggers 8 blur samples on this heavy
+  # water/steam wide shot; one sample alone is ~20 s locally, so blurred
+  # frames exceed Remotion's 120 s timeout (Actions chunk 15, frame 3060)
+  motionBlur="off",
   camera=wide(0, -21, side=8, dist=24, h=9, ty=4.5, shake=RUMBLE(0, 40)),
   vfx=[bridge("drop"), RIVER(), STEAM([0, 2, -20], n=11, size=3.8, color="#e8f2f8", op=0.36, rise=6)],
   sfx=[{"type": "riser_burst", "at": 0, "lead": 2.31}])
@@ -606,6 +610,7 @@ S("63_bridge_splashed", 319, "waterLate",
           A("sister", -1, -25, yaw=180, face="hollowShock", clips=[CW("castUpBoth", 322)])],
   crowds=[crowd([-8, -44, -5, -30], 12, "water", 55, "panic", 0.3, 77),
           crowd([5.5, -44, 11, -30], 12, "fire", -55, "panic", 0.3, 79)],
+  motionBlur="off",  # same timeout risk as 62: IMPACT shake + water/steam/crowds
   camera=med(0, -24, side=-5.4, dist=12.5, h=5.2, ty=4.2, shake=IMPACT(6)),
   vfx=[bridge("drop"), RIVER(), STEAM([0, 2.4, -20], n=12, size=4.2, color="#eef6fa", op=0.38, rise=6)],
   sfx=[{"type": "splash", "word": 322}, {"type": "crowd_panic", "dur": "shot", "gain": -15}])

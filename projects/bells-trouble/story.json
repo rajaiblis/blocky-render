@@ -45078,6 +45078,7 @@
      "opacity": 0.36
     }
    ],
+   "motionBlur": "off",
    "sfx": [
     {
      "type": "riser_burst",
@@ -45725,6 +45726,7 @@
      "opacity": 0.38
     }
    ],
+   "motionBlur": "off",
    "sfx": [
     {
      "type": "splash",

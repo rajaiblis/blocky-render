@@ -46078,7 +46078,8 @@
        "vignette": 0
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "63_bridge_splashed",
@@ -46743,7 +46744,8 @@
        "vignette": 0
       }
      }
-    }
+    },
+    "motionBlur": "off"
    },
    {
     "id": "64_spray_quiet",
