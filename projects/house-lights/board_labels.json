@@ -1,0 +1,922 @@
+[
+ {
+  "n": 1,
+  "id": "01_aerial",
+  "t": 0,
+  "dur": 1.7,
+  "line": "In this world, in our town,",
+  "look": "DUSK_MAGENTA",
+  "set": "aerialKingdoms",
+  "camera": "very wide, push-in 12 %"
+ },
+ {
+  "n": 2,
+  "id": "02_one_house",
+  "t": 1.7,
+  "dur": 2.67,
+  "line": "one house turns its lights on by itself.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 3,
+  "id": "03_nobody_lived",
+  "t": 4.37,
+  "dur": 2.6,
+  "line": "You see, nobody has lived there for ten years.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 4,
+  "id": "04_no_car",
+  "t": 6.97,
+  "dur": 1.37,
+  "line": "No car in the driveway.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 5,
+  "id": "05_no_curtains",
+  "t": 8.33,
+  "dur": 1.23,
+  "line": "No curtains moving.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 6,
+  "id": "06_no_one_home",
+  "t": 9.57,
+  "dur": 1.37,
+  "line": "No one home at all.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "07_every_night",
+  "t": 10.93,
+  "dur": 1.53,
+  "line": "But every night at seven,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 8,
+  "id": "08_click_porch",
+  "t": 12.47,
+  "dur": 0.77,
+  "line": "click, the",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 9,
+  "id": "09_porch_wakes",
+  "t": 13.23,
+  "dur": 1.23,
+  "line": "porch light wakes up.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 10,
+  "id": "10_kitchen_light",
+  "t": 14.47,
+  "dur": 0.9,
+  "line": "Then the kitchen.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 11,
+  "id": "11_stairs_light",
+  "t": 15.37,
+  "dur": 0.93,
+  "line": "Then the stairs.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 12,
+  "id": "12_every_window",
+  "t": 16.3,
+  "dur": 2.2,
+  "line": "Then every window, one by one,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 9 %"
+ },
+ {
+  "n": 13,
+  "id": "13_walking_through",
+  "t": 18.5,
+  "dur": 1.87,
+  "line": "like somebody is walking through.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 14,
+  "id": "14_baker_crosses",
+  "t": 20.37,
+  "dur": 1.37,
+  "line": "The baker crosses the street to",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 15,
+  "id": "15_avoid_it",
+  "t": 21.73,
+  "dur": 0.8,
+  "line": "avoid it.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 16,
+  "id": "16_guard_salutes",
+  "t": 22.53,
+  "dur": 1.1,
+  "line": "Our guard salutes it,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 17,
+  "id": "17_just_in_case",
+  "t": 23.63,
+  "dur": 1.23,
+  "line": "just in case.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 18,
+  "id": "18_strange_part",
+  "t": 24.87,
+  "dur": 2.77,
+  "line": "And here is the strange part nobody explains.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 21 %"
+ },
+ {
+  "n": 19,
+  "id": "19_top_window",
+  "t": 27.63,
+  "dur": 2.57,
+  "line": "The top window always blinks twice.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 20,
+  "id": "20_blink_one",
+  "t": 30.2,
+  "dur": 0.63,
+  "line": "Blink.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 4 %"
+ },
+ {
+  "n": 21,
+  "id": "21_blink_two",
+  "t": 30.83,
+  "dur": 0.67,
+  "line": "Blink.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 22,
+  "id": "22_goodnight",
+  "t": 31.5,
+  "dur": 1.97,
+  "line": "Like the house is saying goodnight.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 23,
+  "id": "23_my_name",
+  "t": 33.47,
+  "dur": 1.07,
+  "line": "My name is Milo, and",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 24,
+  "id": "24_afraid_dark",
+  "t": 34.53,
+  "dur": 1.7,
+  "line": "I am afraid of the dark.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 25,
+  "id": "25_lamp_on",
+  "t": 36.23,
+  "dur": 1.37,
+  "line": "I sleep with a lamp on.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 26,
+  "id": "26_flashlight",
+  "t": 37.6,
+  "dur": 1.57,
+  "line": "I sleep with a flashlight too.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 27,
+  "id": "27_lamp_tired",
+  "t": 39.17,
+  "dur": 2,
+  "line": "Just in case the lamp gets tired.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 28,
+  "id": "28_school_wide",
+  "t": 41.17,
+  "dur": 1.23,
+  "line": "At school, the others call me",
+  "look": "DUSK_MAGENTA",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 21 %"
+ },
+ {
+  "n": 29,
+  "id": "29_nightlight_boy",
+  "t": 42.4,
+  "dur": 1.33,
+  "line": "Nightlight Boy.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 30,
+  "id": "30_grandma_says",
+  "t": 43.73,
+  "dur": 1.27,
+  "line": "Grandma used to say, a",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 31,
+  "id": "31_lit_window_promise",
+  "t": 45,
+  "dur": 1.9,
+  "line": "lit window is a promise.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 32,
+  "id": "32_expected_home",
+  "t": 46.9,
+  "dur": 2.27,
+  "line": "It means somebody is expected home.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 33,
+  "id": "33_blackest_night",
+  "t": 49.17,
+  "dur": 2.27,
+  "line": "Then came the blackest night of the year.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 34,
+  "id": "34_storm_knocked",
+  "t": 51.43,
+  "dur": 1.37,
+  "line": "A storm knocked out every",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 35,
+  "id": "35_every_light",
+  "t": 52.8,
+  "dur": 0.67,
+  "line": "light in town.",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 36,
+  "id": "36_streetlights",
+  "t": 53.47,
+  "dur": 0.87,
+  "line": "Streetlights,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 37,
+  "id": "37_gone_one",
+  "t": 54.33,
+  "dur": 0.87,
+  "line": "gone.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 38,
+  "id": "38_kitchen_lights",
+  "t": 55.2,
+  "dur": 0.5,
+  "line": "Kitchen lights,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 39,
+  "id": "39_gone_two",
+  "t": 55.7,
+  "dur": 0.4,
+  "line": "gone.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 40,
+  "id": "40_lamp_gave_up",
+  "t": 56.1,
+  "dur": 1.97,
+  "line": "Even my lamp gave up.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 41,
+  "id": "41_sister_walking",
+  "t": 58.07,
+  "dur": 1.73,
+  "line": "My little sister was still walking home",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 42,
+  "id": "42_alone",
+  "t": 59.8,
+  "dur": 1.63,
+  "line": "alone from her friend's house at the",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 43,
+  "id": "43_far_end",
+  "t": 61.43,
+  "dur": 1.53,
+  "line": "far end of our street.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 44,
+  "id": "44_mom_hand",
+  "t": 62.97,
+  "dur": 1.17,
+  "line": "Mom held my hand so",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 45,
+  "id": "45_squeaked",
+  "t": 64.13,
+  "dur": 1.37,
+  "line": "tight it squeaked.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 46,
+  "id": "46_dad_candle",
+  "t": 65.5,
+  "dur": 1.53,
+  "line": "Dad ran out with a candle.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 47,
+  "id": "47_wind_blew",
+  "t": 67.03,
+  "dur": 1.03,
+  "line": "The wind blew it out in",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 48,
+  "id": "48_two_steps",
+  "t": 68.07,
+  "dur": 1.1,
+  "line": "two steps.",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 49,
+  "id": "49_guard_lantern",
+  "t": 69.17,
+  "dur": 1.57,
+  "line": "The guard waved his lantern.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 50,
+  "id": "50_baker_loaf",
+  "t": 70.73,
+  "dur": 0.77,
+  "line": "The baker waved a",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 51,
+  "id": "51_glowing_loaf",
+  "t": 71.5,
+  "dur": 1.63,
+  "line": "glowing loaf, somehow.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 52,
+  "id": "52_nobody_see_road",
+  "t": 73.13,
+  "dur": 1.6,
+  "line": "Nobody could see the road.",
+  "look": "NIGHT_EMBER",
+  "set": "nightField",
+  "camera": "wide, push-in 21 %"
+ },
+ {
+  "n": 53,
+  "id": "53_then_click",
+  "t": 74.73,
+  "dur": 1.1,
+  "line": "Then, click.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 54,
+  "id": "54_end_of_street",
+  "t": 75.83,
+  "dur": 1.2,
+  "line": "At the end of the street,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 9 %"
+ },
+ {
+  "n": 55,
+  "id": "55_empty_house_woke",
+  "t": 77.03,
+  "dur": 1.63,
+  "line": "the empty house woke up.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 56,
+  "id": "56_porch_first",
+  "t": 78.67,
+  "dur": 1,
+  "line": "Porch light first.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 57,
+  "id": "57_kitchen_again",
+  "t": 79.67,
+  "dur": 0.93,
+  "line": "Then the kitchen.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 58,
+  "id": "58_stairs_again",
+  "t": 80.6,
+  "dur": 0.87,
+  "line": "Then the stairs.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 59,
+  "id": "59_every_window_bright",
+  "t": 81.47,
+  "dur": 1.03,
+  "line": "Then every window,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 10 %"
+ },
+ {
+  "n": 60,
+  "id": "60_brighter_than_ever",
+  "t": 82.5,
+  "dur": 1.33,
+  "line": "brighter than ever.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 61,
+  "id": "61_top_blinked",
+  "t": 83.83,
+  "dur": 2.4,
+  "line": "And the top window blinked twice.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 62,
+  "id": "62_blink_one2",
+  "t": 86.23,
+  "dur": 0.6,
+  "line": "Blink.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 4 %"
+ },
+ {
+  "n": 63,
+  "id": "63_blink_two2",
+  "t": 86.83,
+  "dur": 0.73,
+  "line": "Blink.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 64,
+  "id": "64_kept_blinking",
+  "t": 87.57,
+  "dur": 2.27,
+  "line": "But this time, it kept blinking.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 65,
+  "id": "65_slow_blink",
+  "t": 89.83,
+  "dur": 0.6,
+  "line": "Slow, then",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 66,
+  "id": "66_fast_blink",
+  "t": 90.43,
+  "dur": 0.63,
+  "line": "fast, then",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide"
+ },
+ {
+  "n": 67,
+  "id": "67_slow_again",
+  "t": 91.07,
+  "dur": 0.8,
+  "line": "slow again.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 68,
+  "id": "68_pointing",
+  "t": 91.87,
+  "dur": 1.27,
+  "line": "Like it was pointing.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 16 %"
+ },
+ {
+  "n": 69,
+  "id": "69_followed_light",
+  "t": 93.13,
+  "dur": 1.53,
+  "line": "We followed the light down the street.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 70,
+  "id": "70_past_fountain",
+  "t": 94.67,
+  "dur": 0.93,
+  "line": "Past the fountain.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 71,
+  "id": "71_past_bakery",
+  "t": 95.6,
+  "dur": 0.93,
+  "line": "Past the bakery.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 72,
+  "id": "72_sister_lamppost",
+  "t": 96.53,
+  "dur": 0.83,
+  "line": "And there was my sister,",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 73,
+  "id": "73_hugging_crying",
+  "t": 97.37,
+  "dur": 2.2,
+  "line": "hugging a lamppost, crying.",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 74,
+  "id": "74_lit_way_home",
+  "t": 99.57,
+  "dur": 2.07,
+  "line": "The house had lit her whole way home.",
+  "look": "NIGHT_EMBER",
+  "set": "waterStreet",
+  "camera": "wide, push-in 21 %"
+ },
+ {
+  "n": 75,
+  "id": "75_understood",
+  "t": 101.63,
+  "dur": 1.4,
+  "line": "That is when I understood.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 13 %"
+ },
+ {
+  "n": 76,
+  "id": "76_never_haunted",
+  "t": 103.03,
+  "dur": 1.5,
+  "line": "The house was never haunted.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 77,
+  "id": "77_keeping_promise",
+  "t": 104.53,
+  "dur": 1.43,
+  "line": "It was keeping a promise.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 78,
+  "id": "78_expected_home2",
+  "t": 105.97,
+  "dur": 1.73,
+  "line": "Somebody was expected home, so it",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 79,
+  "id": "79_left_lights_on",
+  "t": 107.7,
+  "dur": 1.17,
+  "line": "left the lights on.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 80,
+  "id": "80_ten_years",
+  "t": 108.87,
+  "dur": 2.23,
+  "line": "For ten years, it waited for anyone.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 9 %"
+ },
+ {
+  "n": 81,
+  "id": "81_waited_for_us",
+  "t": 111.1,
+  "dur": 1.97,
+  "line": "That night, it waited for us.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 82,
+  "id": "82_every_night_waves",
+  "t": 113.07,
+  "dur": 1.7,
+  "line": "Every night at seven, our whole street",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "very wide, push-in 9 %"
+ },
+ {
+  "n": 83,
+  "id": "83_waves_at_house",
+  "t": 114.77,
+  "dur": 1.3,
+  "line": "waves at the house.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 84,
+  "id": "84_porch_light_coda",
+  "t": 116.07,
+  "dur": 0.63,
+  "line": "Porch light.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 7 %"
+ },
+ {
+  "n": 85,
+  "id": "85_kitchen_coda",
+  "t": 116.7,
+  "dur": 0.57,
+  "line": "Kitchen.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 86,
+  "id": "86_stairs_coda",
+  "t": 117.27,
+  "dur": 0.7,
+  "line": "Stairs.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 7 %"
+ },
+ {
+  "n": 87,
+  "id": "87_top_blinks_coda",
+  "t": 117.97,
+  "dur": 1.87,
+  "line": "And the top window blinks twice.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 8 %"
+ },
+ {
+  "n": 88,
+  "id": "88_blink_one3",
+  "t": 119.83,
+  "dur": 0.4,
+  "line": "Blink.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 4 %"
+ },
+ {
+  "n": 89,
+  "id": "89_blink_two3",
+  "t": 120.23,
+  "dur": 0.73,
+  "line": "Blink.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 90,
+  "id": "90_they_call_me",
+  "t": 120.97,
+  "dur": 0.77,
+  "line": "They still call me",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 91,
+  "id": "91_nightlight_boy2",
+  "t": 121.73,
+  "dur": 1.1,
+  "line": "Nightlight Boy.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 92,
+  "id": "92_wave_back_first",
+  "t": 122.83,
+  "dur": 2.87,
+  "line": "Now I always wave back first.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %"
+ }
+]
